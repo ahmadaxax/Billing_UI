@@ -1,0 +1,164 @@
+.billing-form {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 32px 36px 28px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-200);
+}
+
+.billing-form__header {
+  margin-bottom: 24px;
+}
+
+.billing-form__title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gray-900);
+  letter-spacing: -0.3px;
+  margin-bottom: 10px;
+}
+
+.billing-form__subtitle {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--gray-800);
+  letter-spacing: -0.1px;
+}
+
+.billing-form__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 20px;
+  margin-bottom: 32px;
+}
+
+/* Form Field */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray-700);
+}
+
+.form-field__optional {
+  font-weight: 400;
+  color: var(--gray-400);
+}
+
+.form-field__input {
+  height: 40px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  padding: 0 12px;
+  font-size: 13.5px;
+  color: var(--gray-800);
+  background: var(--white);
+  transition: border-color 0.15s, box-shadow 0.15s;
+  width: 100%;
+}
+
+.form-field__input::placeholder {
+  color: var(--gray-400);
+}
+
+.form-field__input:focus {
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+/* Select */
+.form-field__select-wrap {
+  position: relative;
+}
+
+.form-field__select {
+  height: 40px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  padding: 0 36px 0 12px;
+  font-size: 13.5px;
+  color: var(--gray-800);
+  background: var(--white);
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  cursor: pointer;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-field__select:focus {
+  border-color: var(--blue-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.form-field__select option[value=""] {
+  color: var(--gray-400);
+}
+
+.form-field__chevron {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-55%);
+  font-size: 18px;
+  color: var(--gray-500);
+  pointer-events: none;
+  line-height: 1;
+}
+
+/* Actions */
+.billing-form__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--gray-100);
+}
+
+.billing-form__btn-cancel {
+  height: 40px;
+  padding: 0 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--gray-700);
+  background: var(--white);
+  border: 1px solid var(--gray-300);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.billing-form__btn-cancel:hover {
+  background: var(--gray-50);
+  border-color: var(--gray-400);
+}
+
+.billing-form__btn-save {
+  height: 40px;
+  padding: 0 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--white);
+  background: var(--blue-primary);
+  transition: background 0.15s, transform 0.1s;
+}
+
+.billing-form__btn-save:hover {
+  background: var(--blue-hover);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .billing-form {
+    padding: 20px 16px;
+  }
+  .billing-form__grid {
+    grid-template-columns: 1fr;
+  }
+}

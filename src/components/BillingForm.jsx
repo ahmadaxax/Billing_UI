@@ -62,8 +62,8 @@ const CITIES = {
 
 const BillingForm = ({ onCancel, onSave }) => {
   const [form, setForm] = useState({
-    companyName: 'abhigyan',
-    email: 'abhigyan.pandey@getreelax.com',
+    companyName: '',
+    email: '',
     gst: '',
     pan: '',
     premise: '',
@@ -95,14 +95,14 @@ const BillingForm = ({ onCancel, onSave }) => {
       <div className="billing-form__grid">
         <FormField
           label="Company Name"
-          placeholder="abhigyan"
+          placeholder="Company Name"
           name="companyName"
           value={form.companyName}
           onChange={handle}
         />
         <FormField
           label="Email"
-          placeholder="abhigyan.pandey@getreelax.com"
+          placeholder="Email"
           name="email"
           type="email"
           value={form.email}
